@@ -1,0 +1,9 @@
+record_name,record_type,record_value
+example.com,AAAA,2001:db8::1
+www.example.com,AAAA,2001:db8::2
+api.example.com,AAAA,not-an-ip
+mail.example.com,AAAA,::ffff:192.0.2.1
+intranet.example.com,AAAA,fe80::1
+shop.example.com,AAAA,fd00::5
+www.example.com,AAAA,2001:db8::2
+example.com,A,192.0.2.1
